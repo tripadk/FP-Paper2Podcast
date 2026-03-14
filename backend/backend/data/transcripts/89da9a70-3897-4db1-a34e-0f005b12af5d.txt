@@ -1,0 +1,19 @@
+Host: Welcome to today's episode of "Exploring Innovation." We're with Dr. Rachel Lee, an expert in community engagement and technology. Dr. Lee, let's dive into the first problem statement you've been working on: the Civic Micro-Task Platform. Can you summarize the main issue here?
+
+Expert: Absolutely. The key problem is that people who want to contribute to their community often face barriers due to time constraints and bureaucratic processes. Local authorities also struggle with completing small, essential tasks to keep the community organized and responsive. This gap between willingness and opportunity can be addressed with a community micro-task platform that enables residents to participate in quick, accessible, trustworthy micro-actions.
+
+Host: That's an interesting paradox. What are some key features that this platform should include to bridge this gap?
+
+Expert: The platform should structure and validate small contributions, track progress and impact, create a bridge between residents and local community bodies, turn everyday observations into verified inputs, and lead to measurable improvements within the community.
+
+Host: I see. That's really focusing on making it easy for people to contribute and actually see the impact of their actions. What about the second problem statement, "Bringing Predictability to Perishable Farming"? Can you summarize the key issue and potential solution?
+
+Expert: The main issue is that farmers face uncertainty when deciding when to harvest their produce due to a lack of real-time visibility into demand, nearby supply, storage capacity, and transport availability. This leads to high post-harvest losses, low bargaining power for farmers, inefficiencies in logistics and supply chain management, price volatility, and market fluctuations.
+
+Host: And what kind of mechanism do you propose to address this issue?
+
+Expert: To bring predictability to perishable farming, we need a predictable, transparent, and fair mechanism that provides demand visibility, intelligent aggregation of supply, synchronization of logistics, pre-harvest commitments, and reduction of waste and stabilization of income.
+
+Host: It sounds like you're suggesting a more integrated approach to farming, where data and logistics are all connected to reduce waste and increase efficiency. What about the third problem statement, "Recovery Companion - Staying Connected After Discharge"? Can you walk us through the key issue here?
+
+Expert: The issue is that patients struggle to track their recovery progress at home, often relying on their own observations of small changes without a clear understanding of what's normal and what may be a sign of a problem. A potential solution is a recovery companion platform that empowers patients to track their recovery progress, provides clear context for their observations, helps patients identify normal versus abnormal changes, enables effective communication with healthcare providers, and fosters a sense of community

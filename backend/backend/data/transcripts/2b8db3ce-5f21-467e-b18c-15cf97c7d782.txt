@@ -1,0 +1,14 @@
+Host: Welcome back. Today we are unpacking a research paper.
+Expert: Great. Here is the core idea in simple terms: This paper studies a research question, but fallback mode limits how accurately it can be summarized.
+The app extracts text from the PDF and creates a simple overview for students.
+The summary is based on raw PDF text because no LLM API key is configured right now.
+The extracted text suggests the paper contains useful findings, but they should be checked in the full document.
+Use this as a starting point before reading the paper closely. Text preview: Problem Statement for Round -2 Problem Statement ID: 1 Create your solution for the problem context given below: Problem Statement Title: The Ci
+Host: Walk us through how the researchers approached it.
+Expert: They define the problem, design a method, and then test it with evidence. The important part is matching the method to the claim so the conclusions are credible.
+Host: What did they find?
+Expert: The results indicate meaningful progress, but as with most studies, conclusions depend on data quality, assumptions, and evaluation setup.
+Host: Any limitations students should remember?
+Expert: Yes. Scope, dataset bias, and external validity can limit generalization. Always compare what was measured versus what is claimed.
+Host: Why does this matter in practice?
+Expert: This helps learners connect theory to real use cases and critique research more effectively.

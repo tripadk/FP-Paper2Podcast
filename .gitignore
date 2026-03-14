@@ -1,0 +1,26 @@
+# Frontend dependencies and build output
+node_modules/
+.next/
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Environment files and secrets
+.env
+.env.local
+
+# Storage and logs
+storage/audio/
+storage/uploads/
+logs/
+*.log
+
+# Keep important source and manifest files tracked
+!package.json
+!package-lock.json
+!requirements.txt
+!README.md
+!frontend/src/
+!backend/app/

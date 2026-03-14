@@ -1,0 +1,27 @@
+Host: Welcome back to our podcast, where we explore the latest research and innovations in various fields. Today, we're excited to discuss three unique research papers that address pressing problems in civic engagement, agriculture, and healthcare. Joining me is Dr. Rachel Kim, an expert in the field of technology development and social impact. Dr. Kim, thanks for being here.
+
+Expert: Thank you for having me. I'm thrilled to share these innovative ideas.
+
+Host: Let's dive right in. The first paper focuses on the Civic Micro-Task Platform. Can you explain the research problem behind this project?
+
+Expert: Yes, the Civic Micro-Task Platform addresses the gap between people's desire to contribute to their community and the lack of accessible and structured opportunities for civic engagement. Citizens often have good intentions but face difficulties due to time constraints and formal processes. At the same time, local authorities struggle to manage small tasks that are essential for community maintenance.
+
+Host: That's a great point. The proposed solution seems to be a platform that allows citizens to contribute in small, focused moments. Can you elaborate on how this works?
+
+Expert: Exactly. The Civic Micro-Task Platform enables citizens to perform micro-tasks such as verifying infrastructure, reporting issues, or translating notices. This platform aims to bridge the gap between residents and local community bodies, enabling quick, accessible, and trustworthy community engagement.
+
+Host: That's fascinating. Moving on to the second paper, can you summarize the problem statement for Bringing Predictability to Perishable Farming?
+
+Expert: This research paper focuses on the challenges faced by farmers when harvesting perishable produce. The timing of harvesting is critical, as it affects the yield, income, and price of the crops. Farmers lack real-time visibility into demand, supply, storage capacity, and transport availability, making their decision-making process fragmented and inefficient.
+
+Host: That's a great insight. How does the proposed solution address this issue?
+
+Expert: The system offers a range of features, including demand visibility, intelligent supply aggregation, logistics synchronization, and pre-harvest commitments. This enables farmers to make informed decisions, secure fair prices for their crops, and reduce waste.
+
+Host: It's great to see technology being used to improve the agricultural sector. What about the third paper, Recovery Companion - Staying Connected After Discharge?
+
+Expert: This research paper highlights the challenges faced by patients after discharge from the hospital. Patients often struggle to track their recovery progress, which can impact their health outcomes.
+
+Host: That's a crucial issue. How does Recovery Companion address this problem?
+
+Expert: The platform enables patients to log their daily changes, such as fatigue, pain, swelling, appetite, sleep, and mood. It also provides context and insights to help
